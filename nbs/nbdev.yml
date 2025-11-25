@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "solver"
+  site-url: "https://Gaurav-Adlakha.github.io/solver"
+  description: "solver repo"
+  repo-branch: main
+  repo-url: "https://github.com/Gaurav-Adlakha/solver"
